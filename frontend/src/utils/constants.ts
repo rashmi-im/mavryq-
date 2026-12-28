@@ -9,13 +9,13 @@ export const APP_SHORT_NAME = 'MAVRYQ'
 export const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
   (typeof window !== 'undefined' && window.location.hostname.includes('onrender.com')
-    ? 'https://nytarra-employee.onrender.com/api'
+    ? 'https://mavryq.onrender.com/api'
     : '/api')
 
 export const BACKEND_SERVER_URL =
   import.meta.env.VITE_BACKEND_URL ||
   (typeof window !== 'undefined' && window.location.hostname.includes('onrender.com')
-    ? 'https://nytarra-employee.onrender.com'
+    ? 'https://mavryq.onrender.com'
     : 'http://localhost:8000')
 
 export function getAttachmentUrl(url: string | null | undefined): string {

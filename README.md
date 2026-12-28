@@ -4,14 +4,12 @@ An outcome-driven, production-ready employee task management, daily work logging
 
 ---
 
-## 💻 Local Development URLs
+## 🌐 Live Production Deployment
 
-* **Frontend Web Application:** [http://localhost:5173](http://localhost:5173)
-* **Backend REST API:** [http://localhost:8000](http://localhost:8000)
-* **API Documentation (Swagger UI):** [http://localhost:8000/docs](http://localhost:8000/docs)
-* **Health Check & DB Diagnostics:** [http://localhost:5173/api/health/db](http://localhost:5173/api/health/db)
-
-> *Production deployment URLs will be added here after the fresh deployment.*
+* **Frontend Web Application:** [https://mavryq-frontend.onrender.com](https://mavryq-frontend.onrender.com)
+* **Backend REST API:** [https://mavryq.onrender.com](https://mavryq.onrender.com)
+* **API Documentation (Swagger UI):** [https://mavryq.onrender.com/docs](https://mavryq.onrender.com/docs)
+* **Health Check & DB Diagnostics:** [https://mavryq.onrender.com/api/health/db](https://mavryq.onrender.com/api/health/db)
 
 ---
 

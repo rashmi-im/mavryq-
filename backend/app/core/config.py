@@ -21,8 +21,8 @@ class Settings(BaseSettings):
     api_v1_prefix: str = "/api"
 
     # Comma-separated in .env, parsed into a list below.
-    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,https://nytarra-employee-frontend.onrender.com"
-    frontend_url: str = "https://nytarra-employee-frontend.onrender.com"
+    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,https://mavryq-frontend.onrender.com"
+    frontend_url: str = "https://mavryq-frontend.onrender.com"
 
     # Points at the Dockerized Postgres by default (see root docker-compose.yml).
     # Override in backend/.env for a different host/port/credentials.
