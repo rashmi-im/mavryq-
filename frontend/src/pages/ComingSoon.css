@@ -1,0 +1,36 @@
+.coming-soon {
+  max-width: 480px;
+  margin: var(--space-12) auto 0;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-10) var(--space-8);
+}
+
+.coming-soon__icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-sunken);
+  color: var(--navy-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coming-soon h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-top: var(--space-2);
+  color: var(--color-text-primary);
+}
+
+.coming-soon__desc {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}

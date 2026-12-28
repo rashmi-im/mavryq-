@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: mavryq-employee-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-mavryq}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mavryq}
+      POSTGRES_DB: ${POSTGRES_DB:-mavryq_employee}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - mavryq_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mavryq} -d ${POSTGRES_DB:-mavryq_employee}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mavryq_postgres_data:

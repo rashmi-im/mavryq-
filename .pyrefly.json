@@ -1,0 +1,10 @@
+{
+  "project_root": "/Users/rashmimandal/Downloads/WorkOrbit/backend",
+  "search_paths": [
+    "/Users/rashmimandal/Downloads/WorkOrbit/backend/venv/lib/python3.13/site-packages",
+    "/Users/rashmimandal/Downloads/WorkOrbit/backend"
+  ],
+  "disabled_rules": [
+    "missing-import"
+  ]
+}

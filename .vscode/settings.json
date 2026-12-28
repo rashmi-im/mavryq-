@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv/bin/python",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}/backend/venv/lib/python3.13/site-packages"
+  ],
+  "pyrefly.interpreterPath": "${workspaceFolder}/backend/venv/bin/python",
+  "pyrefly.searchPaths": [
+    "${workspaceFolder}/backend/venv/lib/python3.13/site-packages",
+    "${workspaceFolder}/backend"
+  ],
+  "pyrefly.enabled": false,
+  "pyrefly.diagnostics.suppress": [
+    "missing-import",
+    "parse-error"
+  ]
+}
